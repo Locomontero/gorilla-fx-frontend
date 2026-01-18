@@ -19,6 +19,19 @@ operações de **transferências internacionais**, **conversão de moedas**,
 - ⚡ **Vite** (build rápido e moderno)
 
 ---
+## 🎨 Design (Figma)
+
+O layout e a experiência visual do **Gorilla FX** foram planejados e prototipados no **Figma**, garantindo uma interface moderna, intuitiva e focada em usabilidade.
+
+O design contempla:
+- Área do Cliente (dashboard, extrato, transferências e câmbio)
+- Área Administrativa
+- Componentes reutilizáveis
+- Identidade visual da casa de câmbio Gorilla FX
+
+🔗 Link do Figma: **BLOQUEADO PRA CONSULTA EXTERNA**
+
+---
 
 ## 🏦 Funcionalidades
 
